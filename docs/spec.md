@@ -28,4 +28,11 @@
 ## Kilit ekranı modları (öneri)
 - **Derinlik modu (varsayılan):** kilit ekranında sahnenin ilk karesi sabit görsel olarak durur, derinliği telefon uygular. Kilit açılınca ana ekrandaki canlı duvar kağıdı aynı kareden başlar, yumuşakça hızlanır, yavaşlar, durur.
 - **Hareket modu:** animasyon kilit ekranında oynar, kilit açılınca yavaşlayıp durur. Sistem derinliğinin çalışmadığı varsayılır.
+- Her duvar kağıdı kendi varsayılan modunu belirtir; kullanıcı değiştirebilir.
+- Tetikleyiciler hazır bir listeden seçilir (ekran açılınca, kilit açılınca, ana ekrana dönünce). Süre ve sıklık sınırını runtime koyar.
 - Risk: kilit ve ana ekranın kırpma, yakınlaştırma veya karartma farkı geçişte sıçrama yaratabilir.
+
+## İlk örnek sahne (öneri)
+- Barok, koyu arka planlı bir tablo; figürler ön plan katmanı.
+- Hareket: yavaş ışık değişimi, hafif toz parçacıkları, çok küçük parallax. Figürler deforme edilmez.
+- Yalnızca kullanım hakkı açık görseller kullanılır.
