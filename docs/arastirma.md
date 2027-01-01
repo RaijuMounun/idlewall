@@ -32,6 +32,9 @@ Judder hareket hızıyla artıyor ([patent][jud]). Kare başına kayma = hız / 
 - Ekranı Hardware Composer ve/veya GPU birleştirir. Ekran değişmiyorken overlay her zaman daha verimli değildir. [HWC][hwc]
 - Mali ve Adreno karo tabanlı (tile-based) GPU'lardır; bellek bant genişliği güç bütçesinin büyük parçası olabilir. [Arm][arm]
 
+- `EGL_KHR_partial_update` ile GPU'da yalnızca değişen bölge çizilebilir; Arm bunu `buffer_age` yerine öneriyor. [Arm][pu]
+- Çıkarım: toz gibi küçük hareketlerde işe yarar; tüm ekranı etkileyen parallax veya ışık değişiminde yaramaz.
+
 ## 3. Mevcut ölçümler
 
 - Hareketli duvar kağıdında fps başına tüketimi ölçen bir çalışma bulunamadı.
@@ -92,3 +95,4 @@ Judder hareket hızıyla artıyor ([patent][jud]). Kare başına kayma = hız / 
 [bee]: https://gadgets.beebom.com/guides/nothing-os-4-1-features
 [nco]: https://nothing.community/d/58487-nothing-phone-3-nothing-os-b41-260603-1221-changelog
 [dc]: https://github.com/PebbleYYC/DepthClock
+[pu]: https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/mali-performance-3-is-egl_5f00_buffer_5f00_preserved-a-good-thing
